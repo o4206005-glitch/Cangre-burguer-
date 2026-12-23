@@ -16,5 +16,4 @@ Restaurante local necesitaba menú digital sin costo de plataforma, con pedidos 
 ## Stack
 HTML5 · CSS3 (Variables, Flexbox) · JavaScript Vanilla · GitHub Pages
 
-## Capturas
-[agrega 2-3 screenshots del menú y el carrito]
+
