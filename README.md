@@ -1,19 +1,21 @@
-# Cangre-burguer-
-# cangre-burgers-menu
-Menú digital premium con carrito de compras y envío de pedidos a WhatsApp para restaurante.
+# Cangre Burger's — Menú Digital con Pedidos por WhatsApp
 
-# Cangre Burger's - Menú Digital 🍔
+Menú digital para restaurante local. Los clientes navegan, agregan al carrito, y el pedido se envía directamente al WhatsApp del dueño.
 
-Menú digital interactivo desarrollado para un restaurante local. 
+**Demo en vivo:** https://o4206005-glitch.github.io/Cangre-burguer-/
+**App Android:** [enlace de descarga del APK si lo tienes]
 
-## Características:
-- Catálogo de productos con fotos.
-- Carrito de compras dinámico (suma y resta cantidades).
-- Integración directa con la API de WhatsApp para envío de pedidos.
-- Diseño responsive (adaptado a teléfonos móviles).
-- Precios diferenciados (Online y Local) con lógica de descuentos.
+## Problema que resuelve
+Restaurante local necesitaba menú digital sin costo de plataforma, con pedidos directos por WhatsApp.
 
-## Tecnologías usadas:
-- HTML5
-- CSS3 (Variables, Flexbox, diseño oscuro)
-- JavaScript (Vanilla)
+## Lo que hice
+- Carrito de compras con lógica de precios dual (Online vs Local)
+- Integración con API de WhatsApp para envío de pedidos formateados
+- App Android instalable (PWA/WebView)
+- Diseño responsive mobile-first
+
+## Stack
+HTML5 · CSS3 (Variables, Flexbox) · JavaScript Vanilla · GitHub Pages
+
+## Capturas
+[agrega 2-3 screenshots del menú y el carrito]
