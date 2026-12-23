@@ -3,7 +3,6 @@
 Menú digital para restaurante local. Los clientes navegan, agregan al carrito, y el pedido se envía directamente al WhatsApp del dueño.
 
 **Demo en vivo:** https://o4206005-glitch.github.io/Cangre-burguer-/
-**App Android:** [enlace de descarga del APK si lo tienes]
 
 ## Problema que resuelve
 Restaurante local necesitaba menú digital sin costo de plataforma, con pedidos directos por WhatsApp.
